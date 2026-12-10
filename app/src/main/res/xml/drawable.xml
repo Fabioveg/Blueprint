@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <version>1</version>
     <category title="Car 3D Orange" />
@@ -17,4 +18,6 @@
     <item drawable="play_pausa" />
     <item drawable="precedente" />
     <item drawable="successivo" />
+    <item drawable="dsp" />
+    <item drawable="musica_bluetooth" />
 </resources>
