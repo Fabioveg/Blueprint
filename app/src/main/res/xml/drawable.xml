@@ -1,23 +1,16 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <version>1</version>
     <category title="Car 3D Orange" />
     <item drawable="aimp" />
-    <item drawable="chrome" />
     <item drawable="play_store" />
-    <item drawable="gmail" />
-    <item drawable="telefono" />
-    <item drawable="impostazioni" />
-    <item drawable="selettore_app" />
-    <item drawable="bluetooth" />
-    <item drawable="impostazioni_auto" />
-    <item drawable="youtube" />
     <item drawable="google_maps" />
+    <item drawable="chrome" />
     <item drawable="radio" />
-    <item drawable="es_gestore_file" />
-    <item drawable="play_pausa" />
-    <item drawable="precedente" />
-    <item drawable="successivo" />
     <item drawable="dsp" />
-    <item drawable="musica_bluetooth" />
+    <item drawable="musica_bluetooth" />v
+    <item drawable="impostazioni" />
+    <item drawable="telefono" />
+    <item drawable="gmail" />
 </resources>
